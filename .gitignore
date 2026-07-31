@@ -1,0 +1,19 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# IDE
+.vscode/
+
+# Dataset
+data/
+
+# Large trained model
+models/alphabet_model.pkl
+
+# Logs
+*.log
